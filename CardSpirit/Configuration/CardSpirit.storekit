@@ -1,0 +1,25 @@
+{
+  "identifier": "CardSpiritPremium",
+  "products": [
+    {
+      "displayPrice": "4.99",
+      "familyShareable": false,
+      "internalID": "6670912346",
+      "localizations": [
+        {
+          "description": "Unlock unlimited sessions, Hard mode, Card Shifting, and Stats export.",
+          "displayName": "CardSpirit Premium",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.premium.cardspirit",
+      "referenceName": "CardSpirit Premium",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_locale": "en_US",
+    "_storefront": "USA"
+  },
+  "version": { "major": 4, "minor": 0 }
+}
